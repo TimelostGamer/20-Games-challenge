@@ -78,6 +78,7 @@ internal class Paddle(Sprite sprite)
     {
         // Draw the sprite at its current position.
         _sprite.Draw(Core.SpriteBatch, position);
+        Core.SpriteBatch.Draw(_sprite.Region.Texture, GetBounds(), Color.Red);
 
         //if (debugTexture != null)
         {

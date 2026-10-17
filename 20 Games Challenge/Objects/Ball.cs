@@ -87,5 +87,6 @@ internal class Ball(Sprite sprite)
     public void Draw(SpriteBatch spriteBatch, Vector2 position)
     {
         _ballSprite.Draw(spriteBatch, position);
+        Core.SpriteBatch.Draw(_ballSprite.Region.Texture, GetBounds(), Color.Red);
     }
 }

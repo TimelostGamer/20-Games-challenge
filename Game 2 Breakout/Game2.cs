@@ -9,7 +9,6 @@ namespace Game_2_Breakout;
 
 public class Game2 : Core
 {
-
     public Game2() : base("Breakout", 1280, 720, false)
     {
 

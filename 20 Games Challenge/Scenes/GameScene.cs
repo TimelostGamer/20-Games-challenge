@@ -37,6 +37,7 @@ public class GameScene : Scene
     public override void Initialize()
     {
         base.Initialize();
+
         Console.WriteLine($"GameScene is the active scene!\n");
         _gameBounds = Core.GraphicsDevice.PresentationParameters.Bounds;
 
@@ -150,11 +151,12 @@ public class GameScene : Scene
                 _collisionTimer = TimeSpan.Zero;
                 _ball.Bounce(Vector2.UnitX);
             }
-            else if (ballBounds.Intersects(p2PaddleBounds))
+            else if (ballBounds.Intersects(p1PaddleBounds))
             {
                 _collisionTimer = TimeSpan.Zero;
                 _ball.Bounce(-Vector2.UnitX);
             }
+
         }
 
 

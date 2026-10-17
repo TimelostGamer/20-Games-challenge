@@ -1,5 +1,4 @@
-﻿
-
+﻿using Microsoft.Xna.Framework.Input;
 using UntitledEngineThingMaybe.Input;
 
 namespace Game_2_Breakout;
@@ -12,11 +11,13 @@ internal class GameController : BaseGameController
 {
     public override bool MovementLeft()
     {
-        return base.MovementLeft();
+        return SKeyboardInfo.IsKeyDown(Keys.A) ||
+            SKeyboardInfo.IsKeyDown(Keys.Left);
     }
 
     public override bool MovementRight()
     {
-        return base.MovementRight();
+        return SKeyboardInfo.IsKeyDown(Keys.D) || 
+            SKeyboardInfo.IsKeyDown(Keys.Right);
     }
 }
