@@ -1,2 +1,2 @@
-﻿using var game = new Game_3_Space_Invaders.Game1();
+﻿using var game = new Game_3_Space_Invaders.Game3();
 game.Run();
