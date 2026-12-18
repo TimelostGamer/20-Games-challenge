@@ -19,6 +19,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game 3 Space Invaders", "Ga
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game 4 Asteroids", "Game 4 Asteroids\Game 4 Asteroids.csproj", "{2688F606-95AC-47F7-9F63-AE160D49FB25}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Game 5 Tic-Tac-Toe", "Game 5 Tic-Tac-Toe\Game 5 Tic-Tac-Toe.csproj", "{9C1B99A9-9CEC-45C2-ADC8-E914E34B196C}"
+	ProjectSection(ProjectDependencies) = postProject
+		{7296B62E-C4CF-E83A-B48B-594580593C67} = {7296B62E-C4CF-E83A-B48B-594580593C67}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -45,6 +50,10 @@ Global
 		{2688F606-95AC-47F7-9F63-AE160D49FB25}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2688F606-95AC-47F7-9F63-AE160D49FB25}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2688F606-95AC-47F7-9F63-AE160D49FB25}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C1B99A9-9CEC-45C2-ADC8-E914E34B196C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C1B99A9-9CEC-45C2-ADC8-E914E34B196C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C1B99A9-9CEC-45C2-ADC8-E914E34B196C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C1B99A9-9CEC-45C2-ADC8-E914E34B196C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
