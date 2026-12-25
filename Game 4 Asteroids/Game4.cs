@@ -1,7 +1,5 @@
 ﻿using Game_4_Asteroids.Scenes;
 using Gum;
-using Gum.Forms.Controls;
-using Gum.Wireframe;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;

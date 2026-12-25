@@ -1,4 +1,5 @@
-﻿using Game_5_Tic_Tac_Toe.Scenes;
+﻿using Gum;
+using Game_5_Tic_Tac_Toe.Scenes.GameScene;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
@@ -10,6 +11,8 @@ namespace Game_5_Tic_Tac_Toe;
 public class Game5 : Core
 {
 
+    public static GumService GumUI => GumService.Default;
+
     public Game5() : base("Tic-Tac-Toe", 1280, 720, false)
     {
 
@@ -19,6 +22,7 @@ public class Game5 : Core
     {
         base.Initialize();
 
+        InitializeUI();
 
         ChangeScene(new GameScene());
     }
@@ -47,5 +51,26 @@ public class Game5 : Core
 
 
         base.Draw(gameTime);
+    }
+
+
+    private void InitializeUI()
+    {
+        GumUI.Initialize(this, Gum.Forms.DefaultVisualsVersion.V3);
+
+        GumUI.ContentLoader.XnaContentManager = Core.Content;
+
+        /*
+        var button = new Button();
+        button.AddToRoot();
+        button.Width = 200;
+        button.Anchor(Anchor.Center);
+        button.Click += (_, _) => button.Text = $"Clicked\n{System.DateTime.Now}";
+        */
+
+        //FrameworkElement.KeyboardsForUiControl.Add(GumUI.Keyboard);
+        //FrameworkElement.TabReverseKeyCombos.Add(new KeyCombo());
+
+        // Tba: keyboard/controller controls
     }
 }
