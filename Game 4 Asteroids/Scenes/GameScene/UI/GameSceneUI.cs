@@ -19,7 +19,6 @@ internal class GameSceneUI
 
 
         _shipLives = new();
-
         _shipLives.Text = $"Ship lives: ";
         panel.AddChild(_shipLives);
     }

@@ -1,4 +1,5 @@
-﻿using Gum;
+﻿using Game_5_Tic_Tac_Toe.UI;
+using Gum;
 using Gum.Forms.Controls;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -71,6 +72,7 @@ internal class GameScene : Scene
     {
         DeltaTime = (float)gameTime.ElapsedGameTime.TotalSeconds;
 
+        GumUI.Update(gameTime);
 
     }
 
@@ -88,6 +90,11 @@ internal class GameScene : Scene
         GumUI.Root.Children.Clear();
 
         Panel panel = new();
-        
+        panel.Anchor(Gum.Wireframe.Anchor.Center);
+        panel.AddToRoot();
+
+        BoardButton button = new();
+        panel.AddChild(button);
+
     }
 }
