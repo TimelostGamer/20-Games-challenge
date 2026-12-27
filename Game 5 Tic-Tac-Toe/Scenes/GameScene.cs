@@ -1,6 +1,7 @@
 ﻿using Game_5_Tic_Tac_Toe.UI;
 using Gum;
 using Gum.Forms.Controls;
+using Gum.GueDeriving;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using System;
@@ -84,17 +85,40 @@ internal class GameScene : Scene
 
         Core.SpriteBatch.End();
     }
-
+    
     private void InitializeUI()
     {
         GumUI.Root.Children.Clear();
 
-        Panel panel = new();
-        panel.Anchor(Gum.Wireframe.Anchor.Center);
-        panel.AddToRoot();
+        Panel backgroundPanel = new();
+        backgroundPanel.Anchor(Gum.Wireframe.Anchor.Center);
+        backgroundPanel.Width = 500;
+        backgroundPanel.Height = 500;
+        backgroundPanel.AddToRoot();
+        
+        RectangleRuntime rectangle = new();
+        rectangle.Dock(Gum.Wireframe.Dock.Fill);
+        rectangle.IsFilled = true;
+        rectangle.FillColor = Color.Blue;
+        backgroundPanel.AddChild(rectangle);
 
-        BoardButton button = new();
-        panel.AddChild(button);
+        SpriteRuntime sprite = new();
+        sprite.Dock(Gum.Wireframe.Dock.Fill);
+        sprite.SourceFileName = "Images/Tic-Tac-Toe Board";
+        backgroundPanel.AddChild(sprite);
+
+
+        // Todo: add buttons. Probably some alignment thing I can do.
+        for (int i = 0; i < GridSizeX; i++)
+        {
+            for (int j = 0; j < GridSizeY; j++)
+            {
+
+            }
+        }
+
+        //BoardButton button = new();
+        //backgroundPanel.AddChild(button);
 
     }
 }

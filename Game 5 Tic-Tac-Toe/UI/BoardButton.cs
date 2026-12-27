@@ -10,6 +10,7 @@ internal class BoardButton : Button
 
     public BoardButton()
     {
+        Text = "";
         Click += OnPlayerClick;
     }
 
